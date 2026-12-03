@@ -848,19 +848,19 @@ function setLanguage(lang) {
 
   const form = $("#contactForm");
 
-  form.elements.name.placeholder =
+  form.elements.namedItem("name").placeholder =
     translations[lang].placeholderName;
 
-  form.elements.company.placeholder =
+form.elements.namedItem("company").placeholder =
     translations[lang].placeholderCompany;
 
-  form.elements.email.placeholder =
+form.elements.namedItem("email").placeholder =
     translations[lang].placeholderEmail;
 
-  form.elements.country.placeholder =
+form.elements.namedItem("country").placeholder =
     translations[lang].placeholderCountry;
 
-  form.elements.message.placeholder =
+form.elements.namedItem("message").placeholder =
     translations[lang].placeholderMessage;
 
   renderServices();
